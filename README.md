@@ -1,3 +1,5 @@
+
+
 <div align="center">
   <h1>🚀 nextjs-ts-starter</h1>
   <p>Next.js + Tailwind CSS + TypeScript starter packed with useful development features.</p>
@@ -17,7 +19,7 @@
 
 This repository is 🔋 battery packed with:
 
-- ⚡️ **Next.js 12**
+- ⚡️ **Next.js 13**
 - ⚛️ **React 17**
 - ✨ **TypeScript** - Never miss/misunderstand an error with best type checking
 - 🍃 **Tailwind CSS 3** — Configured with CSS Variables to extend the **primary** color
